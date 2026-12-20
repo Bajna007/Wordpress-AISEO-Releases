@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0.0",
   "plugin": "wordpress-aiseo",
-  "version": "0.8.28",
+  "version": "0.9.1",
   "channel": "stable",
   "requires_wordpress": "6.2",
   "requires_php": "7.4",
   "tested_wordpress": "7.1.3",
-  "changelog": "AISEO 0.8.28",
+  "changelog": "AISEO 0.9.1",
   "asset": {
-    "name": "wordpress-aiseo-0.8.28.zip",
-    "size": 513323,
-    "sha256": "cac7a15e044ff4f003cfefcf2ece348380d6edfa8f48cce3d36f9fe006121d22"
+    "name": "wordpress-aiseo-0.9.1.zip",
+    "size": 524232,
+    "sha256": "0165859c71a89ef0f614dcee6c42ad64d970762b421c2cb3a73ea6b543843d17"
   },
-  "package_url": "https://github.com/Bajna007/Wordpress-AISEO-Releases/releases/download/v0.8.28/wordpress-aiseo-0.8.28.zip",
-  "release_commit": "12d826991ed3da76d434521ff6a3cf170612b5f8",
-  "published_at": "2026-12-20T11:08:57.726Z",
-  "expires_at": "2027-01-19T11:08:57.726Z",
-  "release_sequence": 1797764937,
-  "signature": "6RFDZh0ULrfCsuRNpKGiTQltylVmKT6dJoTwKW27FxNMxGEBzlNKgZ9G4KKN1oZoNt9rBRQ785dcsqECkgCiDQ=="
+  "package_url": "https://github.com/Bajna007/Wordpress-AISEO-Releases/releases/download/v0.9.1/wordpress-aiseo-0.9.1.zip",
+  "release_commit": "c48ee963ec77a662fd307fffcbd06705d708807d",
+  "published_at": "2026-12-20T12:10:39.669Z",
+  "expires_at": "2027-01-19T12:10:39.669Z",
+  "release_sequence": 1797768639,
+  "signature": "prFcoZzRcDNBj2dVGTjPMWpilqlwSvzo/3wfX9TYyfWg6t0IrP8ZGr+Ds0dS6mK4za4nRL/soDC0uKOGaODaBQ=="
 }
