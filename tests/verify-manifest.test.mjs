@@ -15,7 +15,9 @@ test("stable manifest verifies with tracked private-source public key", async ()
   );
 
   assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /verified-release\|channel=stable\|version=0\.7\.30/);
+  const manifest = JSON.parse(await readFile(path.join(repositoryRoot, "stable/manifest.json"), "utf8"));
+  assert.equal(result.stdout.trim().split("|").slice(0, 3).join("|"),
+    `verified-release|channel=stable|version=${manifest.version}`);
 });
 
 test("public repository contains no signing implementation", async () => {
